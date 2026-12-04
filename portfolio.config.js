@@ -1,4 +1,5 @@
 /* Edit this file, or use customize.html to create it without coding. */
+/* Edit this file, or use customize.html to create it without coding. */
 window.PORTFOLIO = {
   name: 'Your Name', firstName: 'YOUR NAME', role: 'Developer & Creator',
   intro: 'Introduce yourself in two sentences. Describe the work you do, the people you help and what you care about.',
